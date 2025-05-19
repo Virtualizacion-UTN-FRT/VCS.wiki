@@ -1,0 +1,1 @@
+Los estudiantes aprenden a crear, configurar, clonar y gestionar máquinas virtuales, incluyendo la asignación de recursos (CPU, memoria, almacenamiento). 
