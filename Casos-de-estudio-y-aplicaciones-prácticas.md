@@ -1,0 +1,1 @@
+Se examinan aplicaciones reales de la virtualización en diferentes sectores, como la industria, la educación y la investigación. 
