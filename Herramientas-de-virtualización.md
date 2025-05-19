@@ -1,0 +1,1 @@
+Se estudian las principales tecnologías y software de virtualización, como VMware, VirtualBox, Hyper-V, entre otros. 
