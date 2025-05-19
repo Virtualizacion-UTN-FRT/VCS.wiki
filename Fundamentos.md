@@ -1,0 +1,1 @@
+Se explican los conceptos básicos, como los tipos de virtualización (de servidores, de almacenamiento, de redes, de escritorio, etc.), la diferencia entre hypervisores (tipo 1 y tipo 2) y los beneficios de la virtualización. 
