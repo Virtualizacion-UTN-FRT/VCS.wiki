@@ -1,0 +1,1 @@
+Se abordan las plataformas de virtualización en la nube, como AWS, Azure y Google Cloud, y sus ventajas e implicaciones. 
